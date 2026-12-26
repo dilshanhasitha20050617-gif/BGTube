@@ -1,0 +1,535 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1711E03A827A6278AC3EC93A /* AppConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB65269CD98A7EE9FE16700E /* AppConstants.swift */; };
+		6B0284528F865729E65333ED /* BGTubeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30AC72011A974D2CD23B84DC /* BGTubeApp.swift */; };
+		D09B9366CA70BDD004848D7B /* PlaybackState.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9C50C20AD041666A98EC205 /* PlaybackState.swift */; };
+		317035E7BA04AFA3E18477EB /* PlayerError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FD5413627CE8BF6FF6A0594 /* PlayerError.swift */; };
+		C5D7F7BFE963AD141BE3D92C /* URLValidationState.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC07232C78E228B69508E299 /* URLValidationState.swift */; };
+		A32EE59E2AB6D17624A44375 /* YouTubeVideo.swift in Sources */ = {isa = PBXBuildFile; fileRef = D784D738195838644C323521 /* YouTubeVideo.swift */; };
+		6854C5C755F8CA679243A7A8 /* AudioSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDCA4A34D135442C8CF877AB /* AudioSessionManager.swift */; };
+		D52C942C515165E44C587385 /* NowPlayingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3D27BD03C925D10F8E9B83C /* NowPlayingService.swift */; };
+		7184E11CA19FF3FCF9D865AE /* YouTubeMetadataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 502F6E758E753F700DE22BDC /* YouTubeMetadataService.swift */; };
+		E284A45EA3E539048A1B1C8B /* YouTubePlayerController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5642045143B365B39AAE623E /* YouTubePlayerController.swift */; };
+		D76D9162487A98F652CA17B1 /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9E43CD1D262E2EE1F244803 /* Haptics.swift */; };
+		2DB46D8013B9C3D052A9C2DD /* TimeFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51ED507A8F896AA1F1CA456A /* TimeFormatter.swift */; };
+		EB3E98BF985690E9F6DF9D10 /* YouTubeURLParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60DB063FAEE87F55E5A7DF87 /* YouTubeURLParser.swift */; };
+		F272BF31364299DBCD52E6F4 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = D210BB39442A9BB2E27DD0D5 /* AppTheme.swift */; };
+		949D8C77EAFFB68106BE7FC8 /* ViewModifiers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BF74D6E8DF19E65EEBCEEA7 /* ViewModifiers.swift */; };
+		5FA2055EEF597DC7C47D7C26 /* BackgroundInfoSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06919D68E0E4470EEB65027C /* BackgroundInfoSheet.swift */; };
+		BD8C0948A7483388795FEDB1 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ED963F84A90440B675F42E3 /* ContentView.swift */; };
+		5EBBBAFE9459650A0835F408 /* HeaderBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 086D5F2C58DEB741AA6C1988 /* HeaderBar.swift */; };
+		56152E46D7E319527ED1EAC9 /* PlaybackControlsCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB1AEC84D84644079DC5B350 /* PlaybackControlsCard.swift */; };
+		65FDB25809802D8E03E1028B /* PlayerContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79F187807EFBAF35CCBB27F8 /* PlayerContainerView.swift */; };
+		38962F42BCF6497C20A6E222 /* StatusPill.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7031A8CBC201001B702449C /* StatusPill.swift */; };
+		2E993D9776EB4A169ED22D68 /* SystemAudioStatusCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC30761D18F5048196602C1F /* SystemAudioStatusCard.swift */; };
+		2BB21111EA5A23D13E1B3714 /* URLInputCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44FE85C991E292EF53A19AE5 /* URLInputCard.swift */; };
+		D88C938DA1F615CE6B00BEFB /* YouTubeWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0EDABBC7618854B28D34C15 /* YouTubeWebView.swift */; };
+		3B4150E2BCAF08A8DFE1DCEC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 43094BF08F4F690F185F3CFE /* Assets.xcassets */; };
+		79660B8CB7BE412C4E711828 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 7F794B530688CF31ED4D79DB /* PrivacyInfo.xcprivacy */; };
+		C2408FEC8FD0E72C81068151 /* YouTubeURLParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D5EA850ECD5BDAD9D7F11A5 /* YouTubeURLParserTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		032C3BEDBCC0A8674B19B5A2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 675565ECA477F7110ACB6EE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 78D99E6C5327EBF30A409D0F;
+			remoteInfo = BGTube;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		4AF8FD7116E059F4D30D9106 /* BGTube.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BGTube.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EF5A3A91F2D7586DBB51600C /* BGTubeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BGTubeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FB65269CD98A7EE9FE16700E /* AppConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConstants.swift; sourceTree = "<group>"; };
+		30AC72011A974D2CD23B84DC /* BGTubeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BGTubeApp.swift; sourceTree = "<group>"; };
+		E9C50C20AD041666A98EC205 /* PlaybackState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackState.swift; sourceTree = "<group>"; };
+		5FD5413627CE8BF6FF6A0594 /* PlayerError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerError.swift; sourceTree = "<group>"; };
+		FC07232C78E228B69508E299 /* URLValidationState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLValidationState.swift; sourceTree = "<group>"; };
+		D784D738195838644C323521 /* YouTubeVideo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YouTubeVideo.swift; sourceTree = "<group>"; };
+		DDCA4A34D135442C8CF877AB /* AudioSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSessionManager.swift; sourceTree = "<group>"; };
+		C3D27BD03C925D10F8E9B83C /* NowPlayingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlayingService.swift; sourceTree = "<group>"; };
+		502F6E758E753F700DE22BDC /* YouTubeMetadataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YouTubeMetadataService.swift; sourceTree = "<group>"; };
+		5642045143B365B39AAE623E /* YouTubePlayerController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YouTubePlayerController.swift; sourceTree = "<group>"; };
+		D9E43CD1D262E2EE1F244803 /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
+		51ED507A8F896AA1F1CA456A /* TimeFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeFormatter.swift; sourceTree = "<group>"; };
+		60DB063FAEE87F55E5A7DF87 /* YouTubeURLParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YouTubeURLParser.swift; sourceTree = "<group>"; };
+		D210BB39442A9BB2E27DD0D5 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		5BF74D6E8DF19E65EEBCEEA7 /* ViewModifiers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModifiers.swift; sourceTree = "<group>"; };
+		06919D68E0E4470EEB65027C /* BackgroundInfoSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundInfoSheet.swift; sourceTree = "<group>"; };
+		1ED963F84A90440B675F42E3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		086D5F2C58DEB741AA6C1988 /* HeaderBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeaderBar.swift; sourceTree = "<group>"; };
+		AB1AEC84D84644079DC5B350 /* PlaybackControlsCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackControlsCard.swift; sourceTree = "<group>"; };
+		79F187807EFBAF35CCBB27F8 /* PlayerContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerContainerView.swift; sourceTree = "<group>"; };
+		A7031A8CBC201001B702449C /* StatusPill.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusPill.swift; sourceTree = "<group>"; };
+		BC30761D18F5048196602C1F /* SystemAudioStatusCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemAudioStatusCard.swift; sourceTree = "<group>"; };
+		44FE85C991E292EF53A19AE5 /* URLInputCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLInputCard.swift; sourceTree = "<group>"; };
+		C0EDABBC7618854B28D34C15 /* YouTubeWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YouTubeWebView.swift; sourceTree = "<group>"; };
+		43094BF08F4F690F185F3CFE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7F794B530688CF31ED4D79DB /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		C0CA5066160874EB5C57EFA7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8D5EA850ECD5BDAD9D7F11A5 /* YouTubeURLParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YouTubeURLParserTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		81D4C846A82367DDBFD48181 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7497CE16DBEA964BE630AAC1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		171D6C198AE40ED4A040BB61 = {
+			isa = PBXGroup;
+			children = (
+				A28182C8ED02BCBE1B99492A /* BGTube */,
+				C69168B9539F1CE13575376F /* BGTubeTests */,
+				27376E0C7D98A85EF39644D5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		27376E0C7D98A85EF39644D5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4AF8FD7116E059F4D30D9106 /* BGTube.app */,
+				EF5A3A91F2D7586DBB51600C /* BGTubeTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A28182C8ED02BCBE1B99492A /* BGTube */ = {
+			isa = PBXGroup;
+			children = (
+				C91E6A28B6F4A7BD9A3440FB /* App */,
+				491BABEE199CD99A0D69206B /* Models */,
+				0B9E0D0CA6A60CF943547352 /* Services */,
+				2D482FF03621A37DF08826F7 /* Utilities */,
+				5D96BCC52BF8EE7DDAA5AEDC /* Theme */,
+				710E3931525F181C6139C7F7 /* Views */,
+				C80145B6BCC3D4CB3557A021 /* Components */,
+				344C59A2876205E591882829 /* Resources */,
+			);
+			path = BGTube;
+			sourceTree = "<group>";
+		};
+		C91E6A28B6F4A7BD9A3440FB /* App */ = {
+			isa = PBXGroup;
+			children = (
+				FB65269CD98A7EE9FE16700E /* AppConstants.swift */,
+				30AC72011A974D2CD23B84DC /* BGTubeApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		491BABEE199CD99A0D69206B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				E9C50C20AD041666A98EC205 /* PlaybackState.swift */,
+				5FD5413627CE8BF6FF6A0594 /* PlayerError.swift */,
+				FC07232C78E228B69508E299 /* URLValidationState.swift */,
+				D784D738195838644C323521 /* YouTubeVideo.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		0B9E0D0CA6A60CF943547352 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				DDCA4A34D135442C8CF877AB /* AudioSessionManager.swift */,
+				C3D27BD03C925D10F8E9B83C /* NowPlayingService.swift */,
+				502F6E758E753F700DE22BDC /* YouTubeMetadataService.swift */,
+				5642045143B365B39AAE623E /* YouTubePlayerController.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		2D482FF03621A37DF08826F7 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				D9E43CD1D262E2EE1F244803 /* Haptics.swift */,
+				51ED507A8F896AA1F1CA456A /* TimeFormatter.swift */,
+				60DB063FAEE87F55E5A7DF87 /* YouTubeURLParser.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		5D96BCC52BF8EE7DDAA5AEDC /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				D210BB39442A9BB2E27DD0D5 /* AppTheme.swift */,
+				5BF74D6E8DF19E65EEBCEEA7 /* ViewModifiers.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		710E3931525F181C6139C7F7 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				06919D68E0E4470EEB65027C /* BackgroundInfoSheet.swift */,
+				1ED963F84A90440B675F42E3 /* ContentView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		C80145B6BCC3D4CB3557A021 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				086D5F2C58DEB741AA6C1988 /* HeaderBar.swift */,
+				AB1AEC84D84644079DC5B350 /* PlaybackControlsCard.swift */,
+				79F187807EFBAF35CCBB27F8 /* PlayerContainerView.swift */,
+				A7031A8CBC201001B702449C /* StatusPill.swift */,
+				BC30761D18F5048196602C1F /* SystemAudioStatusCard.swift */,
+				44FE85C991E292EF53A19AE5 /* URLInputCard.swift */,
+				C0EDABBC7618854B28D34C15 /* YouTubeWebView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		344C59A2876205E591882829 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				43094BF08F4F690F185F3CFE /* Assets.xcassets */,
+				C0CA5066160874EB5C57EFA7 /* Info.plist */,
+				7F794B530688CF31ED4D79DB /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		C69168B9539F1CE13575376F /* BGTubeTests */ = {
+			isa = PBXGroup;
+			children = (
+				8D5EA850ECD5BDAD9D7F11A5 /* YouTubeURLParserTests.swift */,
+			);
+			path = BGTubeTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		78D99E6C5327EBF30A409D0F /* BGTube */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9E6CCFFEFC4C7E3FE52053E9 /* Build configuration list for PBXNativeTarget "BGTube" */;
+			buildPhases = (
+				AA4CB372F625AE5C957B2D6D /* Sources */,
+				81D4C846A82367DDBFD48181 /* Frameworks */,
+				FA79F144B74ADFED7395C570 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BGTube;
+			productName = BGTube;
+			productReference = 4AF8FD7116E059F4D30D9106 /* BGTube.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6FE18508AC89DE878497E2A8 /* BGTubeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 17B6D4745C29DA41E541BA73 /* Build configuration list for PBXNativeTarget "BGTubeTests" */;
+			buildPhases = (
+				4AB2154604321B4C9DC94C81 /* Sources */,
+				7497CE16DBEA964BE630AAC1 /* Frameworks */,
+				82046DC83F6FFFFE8932B60A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2FD8F09928FF2B17C8FB83EC /* PBXTargetDependency */,
+			);
+			name = BGTubeTests;
+			productName = BGTubeTests;
+			productReference = EF5A3A91F2D7586DBB51600C /* BGTubeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		675565ECA477F7110ACB6EE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					78D99E6C5327EBF30A409D0F = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					6FE18508AC89DE878497E2A8 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = 78D99E6C5327EBF30A409D0F;
+					};
+				};
+			};
+			buildConfigurationList = 1B9DAA1375A387B9D21031EF /* Build configuration list for PBXProject "BGTube" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 171D6C198AE40ED4A040BB61;
+			productRefGroup = 27376E0C7D98A85EF39644D5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				78D99E6C5327EBF30A409D0F /* BGTube */,
+				6FE18508AC89DE878497E2A8 /* BGTubeTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FA79F144B74ADFED7395C570 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B4150E2BCAF08A8DFE1DCEC /* Assets.xcassets in Resources */,
+				79660B8CB7BE412C4E711828 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		82046DC83F6FFFFE8932B60A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA4CB372F625AE5C957B2D6D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1711E03A827A6278AC3EC93A /* AppConstants.swift in Sources */,
+				6B0284528F865729E65333ED /* BGTubeApp.swift in Sources */,
+				D09B9366CA70BDD004848D7B /* PlaybackState.swift in Sources */,
+				317035E7BA04AFA3E18477EB /* PlayerError.swift in Sources */,
+				C5D7F7BFE963AD141BE3D92C /* URLValidationState.swift in Sources */,
+				A32EE59E2AB6D17624A44375 /* YouTubeVideo.swift in Sources */,
+				6854C5C755F8CA679243A7A8 /* AudioSessionManager.swift in Sources */,
+				D52C942C515165E44C587385 /* NowPlayingService.swift in Sources */,
+				7184E11CA19FF3FCF9D865AE /* YouTubeMetadataService.swift in Sources */,
+				E284A45EA3E539048A1B1C8B /* YouTubePlayerController.swift in Sources */,
+				D76D9162487A98F652CA17B1 /* Haptics.swift in Sources */,
+				2DB46D8013B9C3D052A9C2DD /* TimeFormatter.swift in Sources */,
+				EB3E98BF985690E9F6DF9D10 /* YouTubeURLParser.swift in Sources */,
+				F272BF31364299DBCD52E6F4 /* AppTheme.swift in Sources */,
+				949D8C77EAFFB68106BE7FC8 /* ViewModifiers.swift in Sources */,
+				5FA2055EEF597DC7C47D7C26 /* BackgroundInfoSheet.swift in Sources */,
+				BD8C0948A7483388795FEDB1 /* ContentView.swift in Sources */,
+				5EBBBAFE9459650A0835F408 /* HeaderBar.swift in Sources */,
+				56152E46D7E319527ED1EAC9 /* PlaybackControlsCard.swift in Sources */,
+				65FDB25809802D8E03E1028B /* PlayerContainerView.swift in Sources */,
+				38962F42BCF6497C20A6E222 /* StatusPill.swift in Sources */,
+				2E993D9776EB4A169ED22D68 /* SystemAudioStatusCard.swift in Sources */,
+				2BB21111EA5A23D13E1B3714 /* URLInputCard.swift in Sources */,
+				D88C938DA1F615CE6B00BEFB /* YouTubeWebView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4AB2154604321B4C9DC94C81 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C2408FEC8FD0E72C81068151 /* YouTubeURLParserTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2FD8F09928FF2B17C8FB83EC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 78D99E6C5327EBF30A409D0F /* BGTube */;
+			targetProxy = 032C3BEDBCC0A8674B19B5A2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		ADBF2A7E925260D30804AD46 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		97EA59459CE2CD2C081B49D2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E475E78B4B7674E6A9EEE2FC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BGTube/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bgtube.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		070CAE3A41D505EC3BC9FF1E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BGTube/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bgtube.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		171785F61C8E0F9399E7A52D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bgtube.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BGTube.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BGTube";
+			};
+			name = Debug;
+		};
+		67425F3E961F866D782499F2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bgtube.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BGTube.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BGTube";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1B9DAA1375A387B9D21031EF /* Build configuration list for PBXProject "BGTube" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ADBF2A7E925260D30804AD46 /* Debug */,
+				97EA59459CE2CD2C081B49D2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9E6CCFFEFC4C7E3FE52053E9 /* Build configuration list for PBXNativeTarget "BGTube" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E475E78B4B7674E6A9EEE2FC /* Debug */,
+				070CAE3A41D505EC3BC9FF1E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		17B6D4745C29DA41E541BA73 /* Build configuration list for PBXNativeTarget "BGTubeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				171785F61C8E0F9399E7A52D /* Debug */,
+				67425F3E961F866D782499F2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 675565ECA477F7110ACB6EE0 /* Project object */;
+}

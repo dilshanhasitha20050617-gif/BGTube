@@ -1,0 +1,81 @@
+name: Build BG Tube (iOS)
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-ios:
+    name: Build & Package Unsigned IPA
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: |
+          xcodebuild -version
+          xcrun simctl list devices available | head -n 40
+
+      - name: Run unit tests on iPhone Simulator
+        run: |
+          SIM_ID=$(xcrun simctl list devices available -j | python3 - <<'PY'
+          import json, sys
+          data = json.load(sys.stdin)["devices"]
+          preferred, fallback = [], []
+          for runtime, devices in sorted(data.items(), reverse=True):
+              if "iOS" not in runtime:
+                  continue
+              for d in devices:
+                  if not d.get("isAvailable"):
+                      continue
+                  name = d.get("name", "")
+                  if "iPhone 12" in name:
+                      preferred.append(d["udid"])
+                  elif name.startswith("iPhone"):
+                      fallback.append(d["udid"])
+          print((preferred or fallback)[0])
+          PY
+          )
+          echo "Using simulator UDID: $SIM_ID"
+          xcodebuild test \
+            -project BGTube.xcodeproj \
+            -scheme BGTube \
+            -destination "platform=iOS Simulator,id=$SIM_ID" \
+            CODE_SIGNING_ALLOWED=NO
+
+      - name: Build unsigned Release app for iOS device
+        run: |
+          xcodebuild clean build \
+            -project BGTube.xcodeproj \
+            -scheme BGTube \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination "generic/platform=iOS" \
+            -derivedDataPath build \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO \
+            ONLY_ACTIVE_ARCH=NO
+
+      - name: Package unsigned BGTube.ipa
+        run: |
+          rm -rf build/Payload build/BGTube.ipa
+          mkdir -p build/Payload
+          cp -R build/Build/Products/Release-iphoneos/BGTube.app build/Payload/BGTube.app
+          cd build
+          zip -qry BGTube.ipa Payload
+          ls -lh BGTube.ipa
+
+      - name: Upload BGTube.ipa artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: BGTube-unsigned-ipa
+          path: build/BGTube.ipa
+          if-no-files-found: error
+          retention-days: 30
